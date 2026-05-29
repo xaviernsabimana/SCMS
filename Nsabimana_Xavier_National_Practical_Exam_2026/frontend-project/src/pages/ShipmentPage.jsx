@@ -144,7 +144,7 @@ const ShipmentPage = () => {
                   name="shipmentStatus"
                   value={formData.shipmentStatus}
                   onChange={handleChange}
-                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 status-select"
                 >
                   <option value="Pending ">Pending</option>
                   <option value="In Transit ">In Transit</option>
@@ -216,7 +216,7 @@ const ShipmentPage = () => {
                           <td className="px-4 py-3">
                             <span className={`px-3 py-1 rounded-full text-xs font-semibold ${
                               shipment.shipmentStatus === 'Delivered' ? 'bg-green-100 text-green-800' :
-                              shipment.shipmentStatus === 'In Transit' ? 'bg-blue-100 text-blue-800' :
+                              shipment.shipmentStatus === 'In Transit' ? 'bg-orange-100 text-orange-800' :
                               'bg-yellow-100 text-yellow-800'
                             }`}>
                               {shipment.shipmentStatus}
@@ -226,7 +226,7 @@ const ShipmentPage = () => {
                           <td className="px-4 py-3">
                             <button
                               onClick={() => handleEdit(shipment)}
-                              className="text-blue-600 hover:text-blue-800 mr-2"
+                              className="text-orange-600 hover:text-orange-800 mr-2"
                             >
                               Edit
                             </button>

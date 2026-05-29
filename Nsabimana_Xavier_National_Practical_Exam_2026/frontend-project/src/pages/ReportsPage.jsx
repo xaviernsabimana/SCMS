@@ -64,7 +64,7 @@ const ReportsPage = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <StatCard label="Suppliers" value={data.suppliers?.count || 0} color="blue" />
+          <StatCard label="Suppliers" value={data.suppliers?.count || 0} color="orange" />
           <StatCard label="Shipments" value={data.shipments?.length || 0} color="green" />
           <StatCard label="Deliveries" value={data.deliveries?.length || 0} color="purple" />
         </div>
@@ -76,7 +76,7 @@ const ReportsPage = () => {
               {data.shipments.map((s, idx) => (
                 <div key={idx} className="flex justify-between items-center p-3 bg-gray-50 rounded">
                   <span className="font-medium">{s.shipmentStatus}</span>
-                  <span className="bg-blue-500 text-white px-3 py-1 rounded-full text-sm">
+                  <span className="bg-orange-500 text-white px-3 py-1 rounded-full text-sm">
                     {s.count} shipments
                   </span>
                 </div>
@@ -119,7 +119,7 @@ const ReportsPage = () => {
               onClick={() => setActiveTab('daily')}
               className={`px-6 py-3 font-semibold transition border-b-2 ${
                 activeTab === 'daily'
-                  ? 'border-blue-600 text-blue-600'
+                  ? 'border-orange-600 text-orange-600'
                   : 'border-transparent text-gray-600 hover:text-gray-800'
               }`}
             >
@@ -129,7 +129,7 @@ const ReportsPage = () => {
               onClick={() => setActiveTab('weekly')}
               className={`px-6 py-3 font-semibold transition border-b-2 ${
                 activeTab === 'weekly'
-                  ? 'border-blue-600 text-blue-600'
+                  ? 'border-orange-600 text-orange-600'
                   : 'border-transparent text-gray-600 hover:text-gray-800'
               }`}
             >
@@ -139,7 +139,7 @@ const ReportsPage = () => {
               onClick={() => setActiveTab('monthly')}
               className={`px-6 py-3 font-semibold transition border-b-2 ${
                 activeTab === 'monthly'
-                  ? 'border-blue-600 text-blue-600'
+                  ? 'border-orange-600 text-orange-600'
                   : 'border-transparent text-gray-600 hover:text-gray-800'
               }`}
             >
@@ -149,7 +149,7 @@ const ReportsPage = () => {
 
           <button
             onClick={fetchReports}
-            className="mb-6 bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition"
+            className="mb-6 bg-orange-600 hover:bg-orange-700 text-white font-bold py-2 px-4 rounded-lg transition"
           >
             Refresh Reports
           </button>

@@ -115,7 +115,7 @@ const DeliveryPage = () => {
                   value={formData.deliveryCode}
                   onChange={handleChange}
                   disabled={!!editingId}
-                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 disabled:bg-gray-100"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 disabled:bg-gray-100"
                   required
                 />
                 <input
@@ -123,7 +123,7 @@ const DeliveryPage = () => {
                   name="deliveryDate"
                   value={formData.deliveryDate}
                   onChange={handleChange}
-                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500"
                   required
                 />
                 <input
@@ -132,14 +132,14 @@ const DeliveryPage = () => {
                   placeholder="Quantity Delivered"
                   value={formData.quantityDelivered}
                   onChange={handleChange}
-                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500"
                   required
                 />
                 <select
                   name="shipmentNumber"
                   value={formData.shipmentNumber}
                   onChange={handleChange}
-                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500"
                   required
                 >
                   <option value="">Select Shipment</option>
@@ -153,7 +153,7 @@ const DeliveryPage = () => {
                   name="deliveryStatus"
                   value={formData.deliveryStatus}
                   onChange={handleChange}
-                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 status-select"
                 >
                   <option value="Success">Success</option>
                   <option value="Delayed">Delayed</option>
@@ -162,7 +162,7 @@ const DeliveryPage = () => {
                 <div className="flex gap-2">
                   <button
                     type="submit"
-                    className="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 rounded-lg transition"
+                    className="flex-1 bg-orange-600 hover:bg-orange-700 text-white font-bold py-2 rounded-lg transition"
                   >
                     {editingId ? 'Update' : 'Add'} Delivery
                   </button>
@@ -229,7 +229,7 @@ const DeliveryPage = () => {
                           <td className="px-4 py-3">
                             <button
                               onClick={() => handleEdit(delivery)}
-                              className="text-blue-600 hover:text-blue-800 mr-2"
+                              className="text-orange-600 hover:text-orange-800 mr-2"
                             >
                               Edit
                             </button>
