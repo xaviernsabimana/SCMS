@@ -17,16 +17,16 @@ html, body, #root {
 }
 
 body {
-  background-color: #f3f4f6;
+  background-color: #fff7ed;
 }
 
 @layer components {
   .btn-primary {
-    @apply px-4 py-2 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition;
+    @apply px-4 py-2 bg-orange-600 text-white rounded-lg font-semibold hover:bg-orange-700 transition;
   }
 
   .btn-secondary {
-    @apply px-4 py-2 bg-gray-600 text-white rounded-lg font-semibold hover:bg-gray-700 transition;
+    @apply px-4 py-2 bg-orange-500 text-white rounded-lg font-semibold hover:bg-orange-600 transition;
   }
 
   .btn-danger {
@@ -38,7 +38,7 @@ body {
   }
 
   .input-field {
-    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500;
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500;
   }
 
   .table-head {
@@ -54,7 +54,7 @@ body {
   }
 
   .status-pending {
-    @apply bg-yellow-100 text-yellow-800;
+    @apply bg-orange-100 text-orange-800;
   }
 
   .status-success {

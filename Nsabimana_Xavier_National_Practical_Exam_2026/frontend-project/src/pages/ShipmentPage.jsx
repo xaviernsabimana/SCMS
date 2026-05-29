@@ -115,7 +115,7 @@ const ShipmentPage = () => {
                   value={formData.shipmentNumber}
                   onChange={handleChange}
                   disabled={!!editingId}
-                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 disabled:bg-gray-100"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500 disabled:bg-gray-100"
                   required
                 />
                 <input
@@ -123,14 +123,14 @@ const ShipmentPage = () => {
                   name="shipmentDate"
                   value={formData.shipmentDate}
                   onChange={handleChange}
-                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500"
                   required
                 />
                 <select
                   name="supplierCode"
                   value={formData.supplierCode}
                   onChange={handleChange}
-                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500"
                   required
                 >
                   <option value="">Select Supplier</option>
@@ -144,10 +144,10 @@ const ShipmentPage = () => {
                   name="shipmentStatus"
                   value={formData.shipmentStatus}
                   onChange={handleChange}
-                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500"
                 >
-                  <option value="Pending">Pending</option>
-                  <option value="In Transit">In Transit</option>
+                  <option value="Pending ">Pending</option>
+                  <option value="In Transit ">In Transit</option>
                   <option value="Delivered">Delivered</option>
                 </select>
                 <input
@@ -156,12 +156,12 @@ const ShipmentPage = () => {
                   placeholder="Destination"
                   value={formData.destination}
                   onChange={handleChange}
-                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500"
                 />
                 <div className="flex gap-2">
                   <button
                     type="submit"
-                    className="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 rounded-lg transition"
+                    className="flex-1 bg-orange-600 hover:bg-orange-700 text-white font-bold py-2 rounded-lg transition"
                   >
                     {editingId ? 'Update' : 'Add'} Shipment
                   </button>

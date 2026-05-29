@@ -9,14 +9,14 @@ const Sidebar = ({ user, onLogout, active }) => {
   ];
 
   return (
-    <div className="w-64 bg-gradient-to-b from-blue-900 to-blue-900 text-white min-h-screen p-6 fixed left-0 top-0">
+    <div className="w-64 bg-gradient-to-b from-orange-900 to-pink-900 text-white min-h-screen p-6 fixed left-0 top-0">
       <div className="mb-6">
         <h1 className="text-2xl font-bold">SupplyNet</h1>
        
       </div>
 
-      <div className="mb-8 pb-8 border-b border-blue-400">
-        <p className="text-sm text-blue-100">Logged in as</p>
+      <div className="mb-8 pb-8 border-b border-orange-400">
+        <p className="text-sm text-orange-100">Logged in as</p>
         <p className="font-semibold text-lg">{user?.username}</p>
       </div>
 
@@ -27,8 +27,8 @@ const Sidebar = ({ user, onLogout, active }) => {
             onClick={() => window.location.hash = item.id}
             className={`w-full text-left px-4 py-3 rounded-lg font-medium transition ${
               active === item.id
-                ? 'bg-blue-500 shadow-lg'
-                : 'hover:bg-blue-500'
+                ? 'bg-gray-500 shadow-lg'
+                : 'hover:bg-gray-500'
             }`}
           >
             {item.label}
